@@ -1,0 +1,13 @@
+{
+    "name": "e-com/cart",
+    "description": "E-commerce cart",
+    "keywords": [
+        "e-commerce",
+        "ecommerce"
+    ],
+    "license": "MIT",
+    "version": "1.0.0",
+    "require": {
+        "php": "^5.0 || ^7.0 || ^8.0"
+    }
+}
